@@ -1,6 +1,6 @@
 ![Detraly Banner](https://i.imgur.com/W4qykOk.jpg)
 
-## Detraly: Deeper Insights. Better Gameplay
+## Detraly: Understand, Decide Grow
 
 Analyze your minecraft server with the #1 most powerful analytical tool
 
@@ -9,4 +9,4 @@ Analyze your minecraft server with the #1 most powerful analytical tool
 **⚡ Website:** [Detraly](https://detraly.com)<br>
 **📊 Dashboard:** [Detraly Dashboard](https://dashboard.detraly.com)
 
-**🌐 Discord:** [Discord](https://discord.gg/jeb3gjJr7h)
+**🌐 Discord:** [Discord](https://discord.detraly.com)
